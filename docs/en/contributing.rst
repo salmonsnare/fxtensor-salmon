@@ -1,5 +1,13 @@
+Contributing
+============
+
+Development setup, tests, pull request guidelines, and the project scope are
+in ``CONTRIBUTING.md`` at the repository root. Community standards, security
+reports, and support channels are in ``CODE_OF_CONDUCT.md``, ``SECURITY.md``,
+and ``SUPPORT.md``.
+
 Contributing figures
-====================
+--------------------
 
 When an issue is resolved, add a corresponding TikZ figure to the docs.
 

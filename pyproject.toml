@@ -43,6 +43,9 @@ docs = [
 [project.urls]
 Homepage = "https://github.com/salmonsnare/fxtensor-salmon"
 Documentation = "https://salmonsnare.github.io/fxtensor-salmon/"
+Repository = "https://github.com/salmonsnare/fxtensor-salmon"
+Issues = "https://github.com/salmonsnare/fxtensor-salmon/issues"
+Changelog = "https://github.com/salmonsnare/fxtensor-salmon/blob/main/CHANGELOG.md"
 
 [tool.setuptools.packages.find]
 where = ["src"]

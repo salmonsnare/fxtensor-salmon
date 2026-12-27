@@ -2,10 +2,15 @@
 
 FXTensorは、テンソルベースの計算を行うためのPythonライブラリであり、特に圏論に基づいた確率的なシステムやプロセスのモデル化に適しています。NumPyを活用して効率的な数値計算を実現しています。ラベル付きインデックスを主にサポートしつつ、ラベルなしの数値インデックスも扱える柔軟な設計が特徴です。
 
+## 対象範囲
+
+FXTensor は、有限マルコフ核を NumPy 配列として表します。domain、codomain、任意のラベルと軸の名前を持ちます。対象は合成、テンソル積、複製、破棄、条件付け、ベイズ反転など、圏論的確率論の有限集合上の操作です。連続分布、サンプリングエンジン、このマルコフ核の設定を外れた一般のテンソル代数は対象外です。
+
 ## ドキュメント
 
 - [English](https://salmonsnare.github.io/fxtensor-salmon/en/)
 - [日本語](https://salmonsnare.github.io/fxtensor-salmon/ja/)
+- [変更履歴](CHANGELOG.md)
 
 ## 中核となる概念
 
@@ -630,6 +635,16 @@ assert not g.is_absolutely_continuous(f)
 ```bash
 pytest
 ```
+
+## 貢献・コミュニティ・セキュリティ・サポート
+
+上の対象範囲に合う貢献を歓迎します。開発環境、テスト、プルリクエストの手順は [CONTRIBUTING.md](CONTRIBUTING.md) を見てください。
+
+- コミュニティの規範: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- セキュリティ報告: [SECURITY.md](SECURITY.md)（公開 Issue には書かないでください）
+- 質問、バグ、機能要望: [SUPPORT.md](SUPPORT.md)
+
+このプロジェクトはボランティアの単独メンテナが維持しています。公開 Issue への最初の返信は、通常 14 日以内です。
 
 ## 参考文献
 - [1] [檜山正幸のキマイラ飼育記 (はてなBlog), マルコフ圏 A First Look -- 圏論的確率論の最良の定式化](https://m-hiyama.hatenablog.com/entry/2020/06/09/154044)
