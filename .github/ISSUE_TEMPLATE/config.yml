@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://salmonsnare.github.io/fxtensor-salmon/
+    about: Read the English and Japanese documentation before opening an issue.
+  - name: Support guide
+    url: https://github.com/salmonsnare/fxtensor-salmon/blob/main/SUPPORT.md
+    about: Where to ask questions, report bugs, and request features.
+  - name: Security policy
+    url: https://github.com/salmonsnare/fxtensor-salmon/blob/main/SECURITY.md
+    about: Report vulnerabilities privately. Do not open a public issue.
+  - name: Private vulnerability report
+    url: https://github.com/salmonsnare/fxtensor-salmon/security/advisories/new
+    about: GitHub private vulnerability reporting for this repository.

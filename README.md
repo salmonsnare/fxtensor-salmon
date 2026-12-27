@@ -2,10 +2,15 @@
 
 FXTensor is a Python library for tensor-based computations, particularly suited for modeling probabilistic systems and processes inspired by category theory. It leverages NumPy for efficient numerical computations. The library primarily supports labeled indices for enhanced readability while maintaining compatibility with unlabeled numeric indices.
 
+## Scope
+
+FXTensor models finite Markov kernels as NumPy arrays with a domain, a codomain, and optional labels and axis names. The library focuses on composition, tensor product, copy, discard, conditioning, Bayesian inversion, and related finite-set operations from categorical probability. Continuous distributions, sampling engines, and a general tensor algebra outside this Markov-kernel setting are out of scope.
+
 ## Documentation
 
 - [English](https://salmonsnare.github.io/fxtensor-salmon/en/)
 - [日本語](https://salmonsnare.github.io/fxtensor-salmon/ja/)
+- [Changelog](CHANGELOG.md)
 
 ## Core Concepts
 
@@ -630,6 +635,16 @@ Tests are implemented in `tests/test_fxtensor.py` using `pytest`.
 ```bash
 pytest
 ```
+
+## Contributing, community, security, and support
+
+Contributions are welcome when they fit the scope above. See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup, tests, and pull request guidelines.
+
+- Community standards: [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+- Security reports: [SECURITY.md](SECURITY.md) (please do not open a public issue)
+- Questions, bugs, and feature requests: [SUPPORT.md](SUPPORT.md)
+
+This is a volunteer, solo-maintainer project. A first reply on a public issue usually takes up to 14 days.
 
 ## References
 - [1] [檜山正幸のキマイラ飼育記 (はてなBlog), マルコフ圏 A First Look -- 圏論的確率論の最良の定式化](https://m-hiyama.hatenablog.com/entry/2020/06/09/154044)

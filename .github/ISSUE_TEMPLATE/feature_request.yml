@@ -1,0 +1,57 @@
+name: Feature request
+description: Propose a change that fits FXTensor's finite Markov-kernel scope.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting an improvement. Please read the project scope in CONTRIBUTING.md first.
+        Large changes should start as an issue before a pull request.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or motivation
+      description: What finite-kernel calculation is hard or impossible with the current API?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the method, behavior, or documentation you want. Include a short API sketch if you have one.
+      render: python
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: How can this be done today with existing FXTensor methods, if at all?
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Core FXTensor operations
+        - Labels or named axes
+        - Inference, independence, or exchangeability
+        - DisCoPy bridge
+        - Documentation or examples
+        - Packaging or developer tooling
+        - Other
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: This request fits finite Markov kernels on NumPy arrays, as described in CONTRIBUTING.md.
+          required: true
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: I agree to follow the project's Code of Conduct.
+          required: true

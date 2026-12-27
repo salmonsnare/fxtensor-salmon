@@ -1,0 +1,80 @@
+name: Bug report
+description: Report a problem with FXTensor so it can be reproduced and fixed.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug. Please search existing issues first.
+        Do not use this form for security vulnerabilities; follow SECURITY.md instead.
+  - type: input
+    id: version
+    attributes:
+      label: FXTensor version
+      description: Output of `python -c "import importlib.metadata as m; print(m.version('fxtensor_salmon'))"` or the installed package version.
+      placeholder: "1.5.0"
+    validations:
+      required: true
+  - type: input
+    id: python-version
+    attributes:
+      label: Python version
+      placeholder: "3.12.3"
+    validations:
+      required: true
+  - type: input
+    id: numpy-version
+    attributes:
+      label: NumPy version
+      placeholder: "2.0.0"
+    validations:
+      required: false
+  - type: dropdown
+    id: install-method
+    attributes:
+      label: How did you install FXTensor?
+      options:
+        - pip install fxtensor-salmon
+        - pip install fxtensor-salmon[discopy]
+        - Editable install from a git checkout
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug, including the observed result and the expected result.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: A short Python snippet that shows the problem. This will be formatted as Python code.
+      render: python
+      placeholder: |
+        import numpy as np
+        from fxtensor_salmon import FXTensor
+    validations:
+      required: true
+  - type: textarea
+    id: traceback
+    attributes:
+      label: Traceback or incorrect output
+      description: Paste the full traceback or the unexpected values. This will be formatted as a code block.
+      render: shell
+    validations:
+      required: false
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and did not find a duplicate.
+          required: true
+        - label: This report is not a security vulnerability.
+          required: true
+        - label: I agree to follow the project's Code of Conduct.
+          required: true
