@@ -3,5 +3,5 @@
 #   pip install -e ".[docs]"
 # DisCoPy is required so autodoc can import fxtensor_salmon.discopy.
 sphinx>=9.2.0
-furo>=2024.8.6
+furo>=2025.12.19
 discopy>=1.2.2,<2
